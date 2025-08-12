@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robina Marriage Bureau</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+ <!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+  <!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top language bar (custom UI) -->
+<!-- <div class="top-lang-bar">
+  <div class="container d-flex justify-content-end">
+    <button id="lang-en" class="lang-btn active">English</button>
+    <button id="lang-ur" class="lang-btn">اردو</button> -->
+  <!-- </div> -->
+<!-- </div> -->
+
+<!-- Hidden Google Translate element (kept off the page visually) -->
+<!-- <div id="google_translate_element" style="display:none;"></div> -->
+
+
+<!-- Navbar -->
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container d-flex justify-content-between align-items-center">
+    
+    <!-- Left: Logo -->
+    <a class="navbar-brand me-auto" href="#">
+      <img src="../assets/rob.jpg" alt="Robina Marriage Bureau Logo">
+    </a>
+    
+    <!-- Middle: Nav Links -->
+    <div class="collapse navbar-collapse justify-content-center align-items-center" id="mainNavbar">
+      <ul class="navbar-nav mb-2 mb-lg-0 gap-3" >
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+       
+        <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+      </ul>
+    </div>
+    
+    <!-- Right: WhatsApp Button -->
+    <a href="https://wa.me/923411485114" target="_blank" class="btn-whatsapp ms-auto d-none d-lg-inline-flex">
+      <!-- <i class="fab fa-whatsapp"> </i> Chat on Whatsapp -->
+       Get Consultation
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler text-black" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+  </div>
+</nav>
+
+
+
+<!-- Hero -->
+ <!-- Hero Section -->
+ <section class="hero-section d-flex flex-column justify-content-end align-items-center">
+  <div class="container hero-text text-center text-white">
+    <h1 class="hero-title animate-fade">Love Starts Here❤️</h1>
+    <p class="hero-subtitle animate-fade-delay">
+      Where hearts meet and journeys begin.
+    </p>
+
+    <div class="mt-4 animate-fade-delay2">
+      <a href="https://wa.me/923411485114" target="_blank" class="btn-find-match ms-3">
+         Find Your Match
+      </a>
+    </div>
+  </div>
+      <!-- <a href="#how-it-works" class="btn-learn-more ms-3 text-decoration-none">How It Works</a>
+    </div>
+     -->
+    <!-- Trust Badges -->
+    <!-- <div class="trust-badges mt-4 animate-fade-delay3">
+      <span class="badge-item">🇦🇪 UAE Registered</span>
+      <span class="badge-item">✅ Verified Profiles</span>
+      <span class="badge-item">🔒 Confidential</span>
+    </div>
+  </div> -->
+
+  <!-- <div class="trust-stats mt-4">
+  
+    <div class="stat-item">
+      <h5>#1 Matchmaking Service</h5>
+    </div>
+  
+    <div class="stat-item">
+      <div class="stars">
+        ⭐⭐⭐⭐⭐
+      </div>
+      <small>Ratings on Play Store by 2.4 lakh users</small>
+    </div>
+  
+    <div class="stat-item">
+      <h5>80 Lakh+ Success Stories</h5>
+    </div>
+  
+  </div> -->
+
+  <div class="info-strip container-fluid mt-5  bottom-0 w-100">
+    
+    <div class="info-item">
+      <span>❤️#1 Matchmaking Service</span>
+    </div>
+
+    <div class="divider mx-4"></div>
+
+    
+      <span>🔒Confidential</span>
+    
+
+    <div class="divider mx-4"></div>
+
+    <div class="info-item">
+      <span>✅15000+ Success Stories</span>
+    </div>
+    
+  </div>
+</section>
+
+
+
+
+  <!-- Why Choose us -->
+   <!-- Why Choose Us -->
+   <section class="why-choose-us ">
+    <div class="container">
+      <!-- Heading -->
+      <div class="text-center mb-5">
+        <h2 class="section-title" data-aos="fade-up">
+          Why Choose <span>Robina Marriage Bureau</span>?
+        </h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          We go beyond matchmaking — offering trust, authenticity, and personal guidance to help you find your perfect match.
+        </p>
+      </div>
+  
+      <div class="row g-4 justify-content-center">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-card text-center p-5">
+            <div class="icon mb-4 text-success">
+              <i class="bi bi-shield-lock-fill"></i>
+            </div>
+            <h4>Verified Profiles</h4>
+            <p>All profiles undergo strict verification for genuine and trustworthy connections.</p>
+          </div>
+        </div>
+  
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-card text-center p-5">
+            <div class="icon mb-4 text-danger">
+              <i class="bi bi-heart-fill"></i>
+            </div>
+            <h4>Proven Success</h4>
+            <p>Hundreds of happy couples united through our personalized matchmaking services.</p>
+          </div>
+        </div>
+  
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-card text-center p-5">
+            <div class="icon mb-4 text-warning">
+              <i class="bi bi-chat-dots-fill"></i>
+            </div>
+            <h4>Personal Guidance</h4>
+            <p>Dedicated support via WhatsApp for fast, friendly, and confidential assistance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  
+
+
+  <!-- underwhy choose  -->
+   <!-- VIP Consultation Banner -->
+<section class="vip-banner my-5" data-aos="fade-up">
+    <div class="container">
+      <div class="vip-banner-box gap-5">
+        
+        <div class=" d-flex flex-column flex-md-row align-items-center justify-content-center gap-3">
+
+          <!-- Left: Logo or Icon -->
+          <div class="vip-logo mb-3 mb-md-0">
+            <img src="../assets/rob.jpg" alt="Robina Marriage Bureau Logo">
+          </div>
+          
+          <!-- Middle: Text -->
+          <div class="vip-text text-center text-md-start">
+            <h5 class="fs-2 ">Experience the world of elite personalised matchmaking by <span>Robina Marriage Bureau</span></h5>
+          </div>
+        </div>
+      
+        <!-- Right: Button -->
+        <div class="mt-5 mt-md-0 d-block w-25 ms-auto btn-div">
+          <a href="https://wa.me/923411485114?text=I%20want%20a%20free%20consultation" target="_blank" class="btn-vip mt-5">
+            Free Consultation
+          </a>
+        </div>
+        </div>
+        
+     
+    </div>
+  </section>
+  
+  
+
+  <!-- How it works  -->
+   <!-- How It Works -->
+   <section id="how-it-works" class="how-it-works py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title" data-aos="fade-up">
+          How It <span>Works</span>
+        </h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          Connecting people worldwide — from Pakistan to the UK, USA, UAE, Australia & the Middle East — 
+          with a simple, fast, and trusted matchmaking process.
+        </p>
+      </div>
+  
+      <div class="row text-center g-4">
+        <!-- Step 1 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="step-card p-4">
+            <div class="step-icon mb-3"><i class="fas fa-comments"></i></div>
+            <h5>Contact Us</h5>
+            <p>Message us on WhatsApp to begin. We cater to diverse backgrounds, cities, mazahib & maslak.</p>
+          </div>
+        </div>
+  
+        <!-- Step 2 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="step-card p-4">
+            <div class="step-icon mb-3"><i class="fas fa-user-edit"></i></div>
+            <h5>Share Your Profile</h5>
+            <p>Provide your details & preferences. Our network covers Pakistan, UK, USA, UAE, Australia & more.</p>
+          </div>
+        </div>
+  
+        <!-- Step 3 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="step-card p-4">
+            <div class="step-icon mb-3"><i class="fas fa-heart"></i></div>
+            <h5>Match & Verify</h5>
+            <p>We find tailored matches within 24 hours, verify each profile, and ensure confidentiality.</p>
+          </div>
+        </div>
+  
+        <!-- Step 4 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="step-card p-4">
+            <div class="step-icon mb-3"><i class="fas fa-handshake"></i></div>
+            <h5>Connect & Begin</h5>
+            <p>Once both sides agree, we connect you. Affordable, accessible, with a proven success record.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  
+  
+ 
+<!-- Happy couple  -->
+ <!-- Happy Couples Section -->
+ <section class="happy-couples py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">
+        Celebrating <span>Happy Couples</span> ❤️
+      </h2>
+      <p class="section-subtitle">
+        Love knows no boundaries. From Pakistan to the UK, UAE, USA, and beyond – 
+        these are just a few of our beautiful success stories.
+      </p>
+      <div class="section-tagline">
+        💍 Turning dreams into reality, one match at a time.
+      </div>
+    </div>
+  
+  
+
+    <!-- Masonry Grid -->
+    <div class="couples-grid">
+      <div class="couple-card tall">
+        <img src="./assets/suc1.png" alt="Ahmed & Ayesha">
+        <div class="couple-overlay"><h5>Ahmed & Ayesha</h5></div>
+      </div>
+
+      <div class="couple-card">
+        <img src="./assets/suc2.png" alt="Omar & Fatima">
+        <div class="couple-overlay"><h5>Omar & Fatima</h5></div>
+      </div>
+
+      <div class="couple-card wide">
+        <img src="./assets/suc4.png" alt="Ali & Sana">
+        <div class="couple-overlay"><h5>Ali & Sana</h5></div>
+      </div>
+
+      <div class="couple-card pic3">
+        <img src="./assets/suc6.png" alt="Khalid & Noor">
+        <div class="couple-overlay"><h5>Khalid & Noor</h5></div>
+      </div>
+
+      <div class="couple-card tall">
+        <img src="./assets/suc5.png" alt="Yashir & Noor">
+        <div class="couple-overlay"><h5>Yasir & Noor</h5></div>
+
+      </div>
+      <!-- New Couple Card -->
+<div class="couple-card tall">
+  <img src="./assets/suc3.png" alt="Couple 6">
+  <div class="couple-overlay">
+    <h5>Zain & Mariam</h5>
+  </div>
+</div>
+<div class="couple-card wide wide2">
+  <img src="./assets/suc7.jpg" alt="Couple 6">
+  <div class="couple-overlay">
+    <h5>Hassan & Zahra</h5>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- service charges -->
+<section class="service-charges-section py-5">
+  <div class="container">
+    <!-- Heading -->
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">
+        Why <span>Service Charges</span> Matter 💼
+      </h2>
+      <p class="section-subtitle">
+        Investing in our service charges means investing in your security, trust, and results.
+      </p>
+    </div>
+
+    <!-- Card Grid -->
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="charge-card">
+          <div class="icon-box">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h5>Data Protection</h5>
+          <p>Covering costs for advanced security protocols like encryption & access controls to safeguard your information.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="charge-card">
+          <div class="icon-box">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h5>Professionalism</h5>
+          <p>Ensuring a professional approach where work is done efficiently and effectively with high standards.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="charge-card">
+          <div class="icon-box">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h5>Time Value</h5>
+          <p>Guaranteeing timely delivery of quality service, respecting the value of your precious time.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+        <div class="charge-card">
+          <div class="icon-box">
+            <i class="fas fa-building"></i>
+          </div>
+          <h5>Corporate Pride</h5>
+          <p>Enhancing our brand’s image by showing our commitment to quality & customer satisfaction.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+     
+
+
+
+<!-- Client Review  -->
+ <!-- Client Reviews -->
+<section class="client-reviews py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">What Our <span>Clients Say</span></h2>
+      <p class="section-subtitle">Real stories from happy couples and families</p>
+    </div>
+
+    <!-- Slider Wrapper -->
+    <div class="review-slider" data-aos="fade-up">
+      
+      <!-- Review 1 -->
+      <div class="review-slide active">
+        <div class="review-content">
+          <img src="../assets/tes1.jpg" alt="User 1" class="review-img">
+          <h5 class="review-name">Ahmed Khan</h5>
+          <p class="review-text">"Robina Marriage Bureau helped me find my perfect match. The process was smooth, professional, and stress-free. Highly recommended!"</p>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-slide">
+        <div class="review-content">
+          <img src="../assets/tes2.jpg" alt="User 2" class="review-img">
+          <h5 class="review-name">Salim Raza</h5>
+          <p class="review-text">"They really care about their clients and take the time to understand what you’re looking for. Excellent service!"</p>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-slide">
+        <div class="review-content">
+          <img src="../assets/tes3.jpg" alt="User 3" class="review-img">
+          <h5 class="review-name">Shahid Ali</h5>
+          <p class="review-text">"A trusted bureau in UAE. Robina's team is honest, respectful, and works with integrity. Thank you for making our dream come true!"</p>
+        </div>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <button class="review-btn prev">&#10094;</button>
+      <button class="review-btn next">&#10095;</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- FAQ  -->
+ <!-- FAQ Section -->
+<section class="faq-section py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+      <p class="section-subtitle">Here are some common questions people ask before joining Robina Marriage Bureau</p>
+    </div>
+
+    <div class="faq-container" data-aos="fade-up">
+      <!-- FAQ 1 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          1. How does Robina Marriage Bureau work?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>We connect individuals and families seeking marriage alliances through a safe, private, and professional process. All you need to do is contact us via WhatsApp, and our representative will guide you.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          2. Why Service Charges Matter?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Service charges are essential for ensuring data safety and professionalism. They help cover the cost of advanced security measures, maintain efficiency, and guarantee a high standard of service.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          3. How much does it cost to join?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>We offer different packages based on your preferences. You can choose the one that suits your needs, and all transactions are handled securely.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          4. Do you verify profiles before sharing?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, we verify profiles to maintain authenticity and ensure serious and genuine matches only.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 5 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          5. How do I start?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Simply click the WhatsApp button on our website, introduce yourself, and we will start the process immediately.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+ <!-- Footer -->
+<footer class="footer-section">
+  <div class="container">
+    <div class="row">
+      
+      <!-- Logo & About -->
+      <div class="col-lg-4 col-md-6 mb-4 footer-about">
+        <img src="images/logo.png" alt="Robina Marriage Bureau" class="footer-logo mb-3">
+        <p>Robina Marriage Bureau is a registered UAE-based matchmaking service, committed to connecting people with integrity, trust, and confidentiality.</p>
+        <p class="registration">📜 Registered in UAE - License No: XXXX</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-4 col-md-6 mb-4 footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact & Social -->
+      <div class="col-lg-4 col-md-12 mb-4 footer-contact">
+        <h5>Contact Us</h5>
+        <p>📍 Dubai, United Arab Emirates</p>
+        <p>📞 <a href="https://wa.me/923411485114" target="_blank">WhatsApp Us</a></p>
+        <div class="social-icons">
+          <a href="https://wa.me/923411485114" target="_blank" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://facebook.com/yourpage" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+    </div>
+    <hr>
+    <div class="footer-bottom text-center">
+      <p>© <span id="year"></span> Robina Marriage Bureau. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+<script src="script.js"></script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
