@@ -787,44 +787,48 @@
 }
 
 
-  
 .footer-section {
-  background-color: #1c1c1c;
+  background: linear-gradient(135deg, #1c1c1c, #2a2a2a);
   color: #fff;
-  padding: 50px 0 20px;
+  padding: 25px 0 10px; /* Reduced height */
+  font-family: 'Poppins', sans-serif;
 }
 
 .footer-logo {
-  max-width: 180px;
+  max-width: 80px; /* smaller logo */
+  max-height: 80px;
+  border-radius: 50%;
 }
 
 .footer-about p {
-  font-size: 14px;
+  font-size: 13px;
   color: #ccc;
+  line-height: 1.4; /* tighter line height */
+  margin-bottom: 8px; /* less spacing */
 }
 
-.footer-about .registration {
-  color: #ec407a;
-  font-weight: 500;
-}
-
-.footer-links h5,
-.footer-contact h5 {
-  font-size: 18px;
-  margin-bottom: 15px;
+.footer-title {
+  font-size: 16px;
+  font-weight: 600;
   color: #fff;
+  border-bottom: 2px solid #ec407a;
+  display: inline-block;
+  padding-bottom: 3px;
+  margin-bottom: 8px; /* less margin */
 }
 
 .footer-links ul {
   list-style: none;
   padding: 0;
+  margin: 0;
 }
 
 .footer-links ul li {
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 
 .footer-links ul li a {
+  font-size: 13px;
   color: #ccc;
   text-decoration: none;
   transition: color 0.3s ease;
@@ -832,44 +836,34 @@
 
 .footer-links ul li a:hover {
   color: #ec407a;
+  padding-left: 3px;
 }
 
 .footer-contact p,
 .footer-contact a {
-  font-size: 14px;
+  font-size: 13px;
   color: #ccc;
-}
-
-.footer-contact a {
-  text-decoration: none;
+  margin-bottom: 6px;
 }
 
 .social-icons a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 35px;
-  height: 35px;
-  border-radius: 50%;
-  background: #333;
-  color: #fff;
-  margin-right: 8px;
-  font-size: 16px;
-  transition: background 0.3s ease;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  margin-right: 6px;
+  /* transition: all 0.2s; */
 }
-
-.social-icons a.whatsapp:hover {
-  background: #25D366;
+.wt,.fb{
+  transition: all 0.2s;
 }
-
-.social-icons a.facebook:hover {
-  background: #1877f2;
+.wt:hover , .fb:hover {
+  scale:1.1;
 }
 
 .footer-bottom {
-  font-size: 14px;
+  font-size: 12px;
   color: #aaa;
-  padding-top: 10px;
+  /* padding-top: 6px; */
 }
 
 @media (max-width: 768px) {
@@ -880,3 +874,5 @@
     justify-content: center;
   }
 }
+
+

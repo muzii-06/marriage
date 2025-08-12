@@ -46,7 +46,8 @@
     <div class="collapse navbar-collapse justify-content-center align-items-center" id="mainNavbar">
       <ul class="navbar-nav mb-2 mb-lg-0 gap-3" >
         <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ's</a></li>
        
         <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
       </ul>
@@ -54,7 +55,7 @@
     
     <!-- Right: WhatsApp Button -->
     <a href="https://wa.me/923411485114" target="_blank" class="btn-whatsapp ms-auto d-none d-lg-inline-flex">
-      <!-- <i class="fab fa-whatsapp"> </i> Chat on Whatsapp -->
+      <i class="fab fa-whatsapp"> </i> 
        Get Consultation
     </a>
 
@@ -70,7 +71,7 @@
 
 <!-- Hero -->
  <!-- Hero Section -->
- <section class="hero-section d-flex flex-column justify-content-end align-items-center">
+ <section id="home" class="hero-section d-flex flex-column justify-content-end align-items-center">
   <div class="container hero-text text-center text-white">
     <h1 class="hero-title animate-fade">Love Starts Here❤️</h1>
     <p class="hero-subtitle animate-fade-delay">
@@ -139,7 +140,7 @@
 
   <!-- Why Choose us -->
    <!-- Why Choose Us -->
-   <section class="why-choose-us ">
+   <section id="about" class="why-choose-us ">
     <div class="container">
       <!-- Heading -->
       <div class="text-center mb-5">
@@ -147,7 +148,7 @@
           Why Choose <span>Robina Marriage Bureau</span>?
         </h2>
         <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-          We go beyond matchmaking — offering trust, authenticity, and personal guidance to help you find your perfect match.
+          Since 2017, we have gone beyond matchmaking — offering trust, authenticity, and personal guidance to help you find your perfect match.
         </p>
       </div>
   
@@ -458,7 +459,7 @@
 
 <!-- FAQ  -->
  <!-- FAQ Section -->
-<section class="faq-section py-5">
+<section id="faq" class="faq-section py-5">
   <div class="container">
     <div class="text-center mb-5" data-aos="fade-up">
       <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
@@ -527,47 +528,54 @@
 
 <!-- Footer -->
  <!-- Footer -->
-<footer class="footer-section">
+ <footer class="footer-section">
   <div class="container">
     <div class="row">
-      
+
       <!-- Logo & About -->
       <div class="col-lg-4 col-md-6 mb-4 footer-about">
-        <img src="images/logo.png" alt="Robina Marriage Bureau" class="footer-logo mb-3">
+        <img src="../assets/rob.jpg" alt="Robina Marriage Bureau" class="footer-logo mb-3">
         <p>Robina Marriage Bureau is a registered UAE-based matchmaking service, committed to connecting people with integrity, trust, and confidentiality.</p>
-        <p class="registration">📜 Registered in UAE - License No: XXXX</p>
+        <!-- <p class="registration">📜 Registered in UAE - License No: XXXX</p> -->
       </div>
 
       <!-- Quick Links -->
       <div class="col-lg-4 col-md-6 mb-4 footer-links">
-        <h5>Quick Links</h5>
+        <h5 class="footer-title">Quick Links</h5>
         <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">How It Works</a></li>
-          <li><a href="#">Packages</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
 
       <!-- Contact & Social -->
       <div class="col-lg-4 col-md-12 mb-4 footer-contact">
-        <h5>Contact Us</h5>
-        <p>📍 Dubai, United Arab Emirates</p>
-        <p>📞 <a href="https://wa.me/923411485114" target="_blank">WhatsApp Us</a></p>
+        <h5 class="footer-title">Contact Us</h5>
+        <p><strong>UAE Office:</strong><br>
+          📍 Office 301, Al Barsha Heights, Dubai, UAE<br>
+          📞 +971 55 327 9516
+        </p>
+        <p><strong>Pakistan Office:</strong><br>
+          📍 Gulzar-e-Hijri Scheme 33, Karachi (Near Dow International)<br>
+          📞 +92 341 148 5114
+        </p>
+        <p>📩 <a href="mailto:info@robinamarriagebureau.com">info@robinamarriagebureau.com</a></p>
         <div class="social-icons">
-          <a href="https://wa.me/923411485114" target="_blank" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
-          <a href="https://facebook.com/yourpage" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/923411485114" target="_blank" class="whatsapp"><i class="fab wt fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=61559778174682" target="_blank" class="facebook"><i class="fab fb fa-facebook-f"></i></a>
         </div>
       </div>
 
     </div>
-    <hr>
+    <hr class=" ">
     <div class="footer-bottom text-center">
       <p>© <span id="year"></span> Robina Marriage Bureau. All Rights Reserved.</p>
     </div>
   </div>
 </footer>
+
 
 
 
