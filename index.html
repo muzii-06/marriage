@@ -526,6 +526,16 @@
 </section>
 
 
+<form id="leadForm">
+  <input id="name" name="name" required placeholder="Full name">
+  <input id="email" name="email" type="email" required placeholder="Email">
+  <input id="age" name="age" type="number" min="18" max="70" required placeholder="Age">
+  <button type="submit">Get Matched Today</button>
+</form>
+
+
+
+
 <!-- Footer -->
  <!-- Footer -->
  <footer class="footer-section">
@@ -588,9 +598,33 @@
     duration: 1000,
     once: true
   });
+  
 </script>
 <script src="script.js"></script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script>
+  const WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwrlwNPcN7fJn4c56sa9XGpExxL9jDKF1rVyDNTNcV_5VGH_FaCxSBAKOHIcX4-urphVA/exec"; // paste web app url here
 
+  document.getElementById('leadForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const age = document.getElementById('age').value.trim();
+
+    // basic client-side validation
+    if (!name || !email) return alert("Please fill required fields.");
+
+    // send POST (no-cors avoids preflight issues)
+    fetch(WEBAPP_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      body: JSON.stringify({name, email, age})
+    });
+
+    // show thank you / reset form
+    alert("Thank you! We received your request. We will contact you shortly.");
+    this.reset();
+  });
+</script>
 </body>
 </html>
