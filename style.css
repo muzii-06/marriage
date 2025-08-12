@@ -81,7 +81,8 @@
   @media (max-width: 992px) {
     .btn-whatsapp {
       margin-top: 8px;
-      display: inline-flex !important;
+      display: block !important;
+      margin: auto;
     }
     .navbar-collapse {
       text-align: center;
